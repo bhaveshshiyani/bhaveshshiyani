@@ -36,11 +36,11 @@ I'm a passionate **Mobile Application Developer** with deep expertise in **Flutt
 ### 📈 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=BhaveshGitDev&show_icons=true&theme=radical" alt="Bhavesh's GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=bhaveshshiyani&show_icons=true&theme=radical" alt="Bhavesh's GitHub Stats" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=BhaveshGitDev&theme=radical" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=bhaveshshiyani&theme=radical" />
 </p>
 
 ---
@@ -55,11 +55,10 @@ I'm a passionate **Mobile Application Developer** with deep expertise in **Flutt
 
 ### 📫 Let's Connect!
 
-- 🔗 [LinkedIn](https://www.linkedin.com/in/bhaveshdev)
-- 📨 Email: [youremail@example.com](mailto:youremail@example.com)
-- 🌐 Portfolio: Coming soon!
+- 🔗 [LinkedIn](https://in.linkedin.com/in/bhavesh-shiyani-b3471a48)
+- 📨 Email: [bhaveshshiyani99@gmail.com](mailto:bhaveshshiyani99@gmail.com)
 
 ---
 
-> “Deliver code like you own the product. Because someday, you might.”
+> _“Build with intent. Deliver with precision. Improve with every commit.”_
 
