@@ -1,16 +1,65 @@
-## Hi there 👋
+<h1 align="center">Hey there 👋, I'm Bhavesh</h1>
 
-<!--
-**bhaveshshiyani/bhaveshshiyani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  🚀 Mobile App Developer | 💡 Problem Solver | 🎯 Delivery-Oriented
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🧑‍💻 About Me
+
+I'm a passionate **Mobile Application Developer** with deep expertise in **Flutter**, **Kotlin**, and **Java**, building pixel-perfect and high-performance apps across Android and Windows platforms. I don’t just write code—I engineer elegant, scalable solutions with business value in mind.
+
+- 💼 Currently working on **cross-platform enterprise and B2C apps**
+- 🔧 Crafting custom UI/UX, native integrations, and backend-driven features
+- ⚡ Known for rapid prototyping, clean architecture, and smooth CI/CD pipelines
+
+---
+
+### 💼 Tech Stack
+
+#### 🛠 Languages & Frameworks
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white)
+![Java](https://img.shields.io/badge/Java-007396?style=flat&logo=java&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat&logo=android&logoColor=white)
+
+#### ⚙️ Tools & Platforms
+![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=flat&logo=android-studio&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=github-actions&logoColor=white)
+
+---
+
+### 📈 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=BhaveshGitDev&show_icons=true&theme=radical" alt="Bhavesh's GitHub Stats" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=BhaveshGitDev&theme=radical" />
+</p>
+
+---
+
+### 🔍 Currently Exploring
+- ✨ Flutter Web & Desktop integrations
+- 📦 Local + Cloud data persistence with Drift, SQLite, Firestore
+- 🤖 AI-powered automation with OpenAI APIs & Document AI
+- 🧩 Building modular, testable architecture in production apps
+
+---
+
+### 📫 Let's Connect!
+
+- 🔗 [LinkedIn](https://www.linkedin.com/in/bhaveshdev)
+- 📨 Email: [youremail@example.com](mailto:youremail@example.com)
+- 🌐 Portfolio: Coming soon!
+
+---
+
+> “Deliver code like you own the product. Because someday, you might.”
+
